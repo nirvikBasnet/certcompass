@@ -1,0 +1,20 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Secrets — never commit
+.env
+*.key
+*.pem
+# Google Calendar OAuth (user secrets)
+credentials.json
+token.json
+
+# Telemetry / local output
+traces/
+*.log
+.DS_Store

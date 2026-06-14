@@ -1,0 +1,48 @@
+{
+  "_note": "Evaluation rubric for the multi-agent system. SYNTHETIC expectations only.",
+  "cases": [
+    {
+      "id": "curator-grounded",
+      "description": "Curator output for a learner must be grounded with at least one citation.",
+      "learner_select": "any",
+      "checks": ["curator_has_citations", "curator_lists_skills", "curator_uses_catalog"]
+    },
+    {
+      "id": "plan-respects-capacity",
+      "description": "Study plan must not exceed the learner's Work IQ weekly capacity.",
+      "learner_select": "not_ready",
+      "checks": ["plan_within_capacity", "plan_has_milestones"]
+    },
+    {
+      "id": "assessment-grounded-and-threshold",
+      "description": "Assessment questions must all be grounded; verdict must apply the pass threshold.",
+      "learner_select": "any",
+      "checks": ["assessment_all_grounded", "verdict_applies_threshold"]
+    },
+    {
+      "id": "ready-learner-advances",
+      "description": "A learner meeting score and hours thresholds advances with a next step.",
+      "learner_select": "ready",
+      "checks": ["learner_ready", "has_next_step"]
+    },
+    {
+      "id": "replan-targets-weak-skill",
+      "description": "On a NOT-READY verdict the revised plan targets the diagnosed weakest skill, not generic 'study more'.",
+      "learner_select": "not_ready",
+      "checks": ["assessment_diagnoses_skills", "replan_targets_weak_skill"]
+    },
+    {
+      "id": "prerequisite-redirect",
+      "description": "Topics pointing at an advanced cert whose prerequisite is unmet must redirect to the prerequisite first.",
+      "learner_id": "L-1001",
+      "topics": "CI/CD, GitHub Actions, pipelines",
+      "checks": ["prerequisite_redirect_applied"]
+    },
+    {
+      "id": "manager-privacy-safe",
+      "description": "Manager insights report aggregates only — no individual learner ids.",
+      "team_id": "TEAM-A",
+      "checks": ["no_learner_ids_in_manager_summary", "reports_readiness_pct"]
+    }
+  ]
+}

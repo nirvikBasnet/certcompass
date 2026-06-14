@@ -1,0 +1,71 @@
+{
+  "_note": "SYNTHETIC Fabric IQ semantic-model seed. Ontology of cert/role/skill/threshold for demo only.",
+  "pass_threshold_practice_score": 75,
+  "recommended_min_hours_factor": 1.0,
+  "certifications": [
+    {
+      "id": "AZ-204",
+      "title": "Developing Solutions for Microsoft Azure",
+      "skills": ["API Development", "Azure Functions", "Storage"],
+      "recommended_hours": 20,
+      "difficulty": "Intermediate",
+      "prerequisites": [],
+      "catalog": {
+        "role": "developer",
+        "product": "azure",
+        "keywords": ["api", "function", "serverless", "storage", "blob", "cosmos", "app service", "container", "web app"]
+      }
+    },
+    {
+      "id": "AZ-400",
+      "title": "Designing and Implementing Microsoft DevOps Solutions",
+      "skills": ["CI/CD", "Monitoring", "GitHub Actions"],
+      "recommended_hours": 25,
+      "difficulty": "Advanced",
+      "prerequisites": ["AZ-204"],
+      "catalog": {
+        "role": "devops-engineer",
+        "product": "azure",
+        "keywords": ["ci/cd", "pipeline", "devops", "github", "monitor", "release", "deploy", "continuous integration"]
+      }
+    },
+    {
+      "id": "AZ-305",
+      "title": "Designing Microsoft Azure Infrastructure Solutions",
+      "skills": ["Architecture", "Identity", "Governance", "Networking"],
+      "recommended_hours": 28,
+      "difficulty": "Advanced",
+      "prerequisites": ["AZ-204"],
+      "catalog": {
+        "role": "solution-architect",
+        "product": "azure",
+        "keywords": ["architecture", "design", "identity", "governance", "network", "infrastructure", "solution"]
+      }
+    },
+    {
+      "id": "DP-203",
+      "title": "Data Engineering on Microsoft Azure",
+      "skills": ["Data Pipelines", "Synapse", "Storage"],
+      "recommended_hours": 22,
+      "difficulty": "Intermediate",
+      "prerequisites": [],
+      "catalog": {
+        "role": "data-engineer",
+        "product": "azure",
+        "keywords": ["data pipeline", "synapse", "storage", "data lake", "etl", "spark", "warehouse", "stream", "data"]
+      }
+    }
+  ],
+  "roles": [
+    { "role": "Cloud Engineer", "primary": "AZ-204", "secondary": "AZ-305" },
+    { "role": "DevOps Engineer", "primary": "AZ-400", "secondary": "AZ-204" },
+    { "role": "Data Engineer", "primary": "DP-203", "secondary": "AZ-305" },
+    { "role": "Solutions Architect", "primary": "AZ-305", "secondary": "AZ-204" }
+  ],
+  "next_step_map": {
+    "AZ-204": "AZ-305",
+    "DP-203": "AZ-305",
+    "AZ-305": "AZ-400",
+    "AZ-400": "AZ-305"
+  }
+}

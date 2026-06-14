@@ -1,0 +1,36 @@
+# Core agent stack — Microsoft Agent Framework (OSS) + Azure AI Foundry SDK.
+# These are optional at runtime: the system degrades gracefully to a deterministic
+# local-mock model and local grounding when they are not installed / not configured,
+# so the demo always runs.
+agent-framework; python_version >= "3.10"
+azure-ai-projects>=1.0.0b1
+azure-identity>=1.17.0
+# Required by the GA azure-ai-projects inference path (get_openai_client()).
+openai>=1.40.0
+
+# Config / utilities
+python-dotenv>=1.0.0
+
+# Demo frontend
+streamlit>=1.36.0
+
+# Telemetry (optional — console exporter used by default)
+opentelemetry-api>=1.25.0
+opentelemetry-sdk>=1.25.0
+
+# MCP client for the Microsoft Learn MCP server (optional)
+mcp>=1.0.0
+
+# CA bundle for the Microsoft Learn Catalog API HTTPS call (optional — the client falls
+# back to a real-data snapshot if the live call can't be verified/reached).
+certifi>=2024.0.0
+
+# Google Calendar direct API for live study-session booking (optional — the Engagement Agent
+# falls back to the zero-auth .ics export when these aren't installed / no OAuth credentials).
+google-api-python-client>=2.100.0
+google-auth-oauthlib>=1.2.0
+
+# Real Foundry IQ grounding via an Azure AI Search knowledge base (optional — the Foundry IQ
+# layer falls back to the local retriever when this/endpoint aren't present). Requires the
+# preview build that includes azure.search.documents.knowledgebases (KnowledgeBaseRetrievalClient).
+azure-search-documents>=11.6.0b4

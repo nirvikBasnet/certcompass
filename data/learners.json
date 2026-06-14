@@ -1,0 +1,72 @@
+{
+  "_note": "SYNTHETIC, generated (not hand-authored). Seeded for reproducibility. No PII.",
+  "seed": 42,
+  "learners": [
+    {
+      "learner_id": "L-1001",
+      "employee_id": "EMP-001",
+      "team_id": "TEAM-A",
+      "role": "Cloud Engineer",
+      "certification": "AZ-204",
+      "practice_score_avg": 58,
+      "hours_studied": 14,
+      "exam_outcome": "Fail",
+      "completed_certs": []
+    },
+    {
+      "learner_id": "L-1002",
+      "employee_id": "EMP-002",
+      "team_id": "TEAM-B",
+      "role": "Cloud Engineer",
+      "certification": "AZ-204",
+      "practice_score_avg": 89,
+      "hours_studied": 23,
+      "exam_outcome": "Pass",
+      "completed_certs": []
+    },
+    {
+      "learner_id": "L-1003",
+      "employee_id": "EMP-003",
+      "team_id": "TEAM-C",
+      "role": "Cloud Engineer",
+      "certification": "AZ-204",
+      "practice_score_avg": 70,
+      "hours_studied": 23,
+      "exam_outcome": "Fail",
+      "completed_certs": []
+    },
+    {
+      "learner_id": "L-1004",
+      "employee_id": "EMP-004",
+      "team_id": "TEAM-A",
+      "role": "Data Engineer",
+      "certification": "DP-203",
+      "practice_score_avg": 58,
+      "hours_studied": 18,
+      "exam_outcome": "Fail",
+      "completed_certs": []
+    },
+    {
+      "learner_id": "L-1005",
+      "employee_id": "EMP-005",
+      "team_id": "TEAM-B",
+      "role": "Data Engineer",
+      "certification": "DP-203",
+      "practice_score_avg": 64,
+      "hours_studied": 15,
+      "exam_outcome": "Fail",
+      "completed_certs": []
+    },
+    {
+      "learner_id": "L-1006",
+      "employee_id": "EMP-006",
+      "team_id": "TEAM-C",
+      "role": "Cloud Engineer",
+      "certification": "AZ-204",
+      "practice_score_avg": 87,
+      "hours_studied": 20,
+      "exam_outcome": "Pass",
+      "completed_certs": []
+    }
+  ]
+}

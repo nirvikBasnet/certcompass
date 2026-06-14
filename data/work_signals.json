@@ -1,0 +1,60 @@
+{
+  "_note": "SYNTHETIC, generated (not hand-authored). Seeded for reproducibility. No PII.",
+  "seed": 42,
+  "work_signals": [
+    {
+      "employee_id": "EMP-001",
+      "team_id": "TEAM-A",
+      "meeting_hours_per_week": 14,
+      "focus_hours_per_week": 21,
+      "preferred_learning_slot": "Morning",
+      "location": "Sydney, AU",
+      "timezone": "Australia/Sydney"
+    },
+    {
+      "employee_id": "EMP-002",
+      "team_id": "TEAM-B",
+      "meeting_hours_per_week": 16,
+      "focus_hours_per_week": 13,
+      "preferred_learning_slot": "Evening",
+      "location": "Sydney, AU",
+      "timezone": "Australia/Sydney"
+    },
+    {
+      "employee_id": "EMP-003",
+      "team_id": "TEAM-C",
+      "meeting_hours_per_week": 23,
+      "focus_hours_per_week": 13,
+      "preferred_learning_slot": "Afternoon",
+      "location": "Singapore, SG",
+      "timezone": "Asia/Singapore"
+    },
+    {
+      "employee_id": "EMP-004",
+      "team_id": "TEAM-A",
+      "meeting_hours_per_week": 18,
+      "focus_hours_per_week": 12,
+      "preferred_learning_slot": "Morning",
+      "location": "New York, US",
+      "timezone": "America/New_York"
+    },
+    {
+      "employee_id": "EMP-005",
+      "team_id": "TEAM-B",
+      "meeting_hours_per_week": 21,
+      "focus_hours_per_week": 19,
+      "preferred_learning_slot": "Afternoon",
+      "location": "New York, US",
+      "timezone": "America/New_York"
+    },
+    {
+      "employee_id": "EMP-006",
+      "team_id": "TEAM-C",
+      "meeting_hours_per_week": 12,
+      "focus_hours_per_week": 18,
+      "preferred_learning_slot": "Afternoon",
+      "location": "London, UK",
+      "timezone": "Europe/London"
+    }
+  ]
+}
